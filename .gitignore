@@ -1,0 +1,35 @@
+# Hanya situs statis dan konfigurasi publik yang masuk ke repositori.
+/*
+!/.gitignore
+!/vercel.json
+!/web/
+/web/*
+!/web/index.html
+!/web/style.css
+!/web/app.js
+!/web/data.js
+!/web/orders.js
+!/web/public.js
+!/web/media/
+
+# Batasi aset publik agar arsip dan gambar cadangan tetap lokal.
+/web/media/*
+!/web/media/IBMPlexSans.ttf
+!/web/media/ibm-plex-OFL.txt
+!/web/media/covvaqe-kerah.png
+!/web/media/covvaqe-kerah-terang.png
+!/web/media/covvaqe-ikon.png
+!/web/media/bapak-covvaqe.webp
+!/web/media/produk[013].webp
+!/web/media/proses1.webp
+!/web/media/tenun.svg
+!/web/media/jacket-*.png
+!/web/media/jacket-*.webp
+!/web/media/jaket-quality-management-company-0[12].png
+!/web/media/jaket-quality-management-company-0[12].webp
+!/web/media/panduan-ukuran-jaket.png
+!/web/media/template-daftar-ukuran-covvaqe.xlsx
+!/web/media/documentation/
+/web/media/documentation/**/*
+!/web/media/documentation/*/
+!/web/media/documentation/*/*.webp
